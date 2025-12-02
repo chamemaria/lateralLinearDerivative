@@ -1,0 +1,22 @@
+Python cache
+
+pycache/
+*.py[cod]
+
+Environments
+
+.env
+.venv
+env/
+venv/
+
+IDE settings
+
+.vscode/
+.idea/
+*.swp
+
+OS files
+
+.DS_Store
+Thumbs.db
